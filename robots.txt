@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Block checkout page from indexing
+Disallow: /cart.html
+
+Sitemap: https://www.pitchwear.com/sitemap.xml

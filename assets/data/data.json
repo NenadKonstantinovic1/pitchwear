@@ -1,0 +1,621 @@
+{
+  "navigation": [
+    {
+      "name": "Home",
+      "filename": "index",
+      "extension": ".html"
+    },
+    {
+      "name": "About",
+      "filename": "about",
+      "extension": ".html"
+    },
+    {
+      "name": "Contact",
+      "filename": "contact",
+      "extension": ".html"
+    },
+    {
+      "name": "Author",
+      "filename": "author",
+      "extension": ".html"
+    },
+    {
+      "name": "Download",
+      "filename": "download",
+      "extension": ".zip"
+    },
+    {
+      "name": "Documentation",
+      "filename": "documentation",
+      "extension": ".pdf"
+    }
+  ],
+  "topbar": [
+    {
+      "type": "Contact number",
+      "content": "+381 64 123 4567"
+    },
+    {
+      "type": "Customer support e-mail",
+      "content": "pitchwear-support@gmail.com"
+    },
+    {
+      "type": "3+ kits discount",
+      "content": "30% off"
+    },
+    {
+      "type": "Free shipping",
+      "content": "For orders with 5 or more kits"
+    }
+  ],
+
+  "socials": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/",
+      "icon": "fab fa-facebook"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://www.twitter.com/",
+      "icon": "fab fa-twitter"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/",
+      "icon": "fab fa-instagram"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/",
+      "icon": "fab fa-youtube"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/",
+      "icon": "fab fa-tiktok"
+    }
+  ],
+
+  "kits": [
+    {
+      "id":1,
+      "imageName": "pw-barcelona-home-2526",
+      "club": {
+        "name": "FC Barcelona",
+        "country": "Spain",
+        "league": {
+          "country": "Spain",
+          "name": "La Liga"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": false
+    },
+    {
+      "id":2,
+      "imageName": "pw-real-madrid-home-2526",
+      "club": {
+        "name": "Real Madrid CF",
+        "country": "Spain",
+        "league": {
+          "country": "Spain",
+          "name": "La Liga"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":3,
+      "imageName": "pw-inter-home-2526",
+      "club": {
+        "name": "FC Internazionale Milano",
+        "country": "Italy",
+        "league": {
+          "country": "Italy",
+          "name": "Serie A"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["M", "L", "XL", "XXL"]
+      },
+      "price": 22,
+      "availability": false
+    },
+    {
+      "id":4,
+      "imageName": "pw-milan-home-2526",
+      "club": {
+        "name": "AC Milan",
+        "country": "Italy",
+        "league": {
+          "country": "Italy",
+          "name": "Serie A"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":5,
+      "imageName": "pw-liverpool-home-2526",
+      "club": {
+        "name": "Liverpool FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":6,
+      "imageName": "pw-man-united-home-2526",
+      "club": {
+        "name": "Manchester United FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": false,
+      "adminsChoice": true
+    },
+    {
+      "id":7,
+      "imageName": "pw-man-city-home-2526",
+      "club": {
+        "name": "Manchester City FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 25,
+      "availability": true,
+      "adminsChoice": true
+    },
+    {
+      "id":8,
+      "imageName": "pw-chelsea-home-2526",
+      "club": {
+        "name": "Chelsea FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["M", "L", "XL", "XXL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":9,
+      "imageName": "pw-juventus-home-2526",
+      "club": {
+        "name": "Juventus FC",
+        "country": "Italy",
+        "league": {
+          "country": "Italy",
+          "name": "Serie A"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":10,
+      "imageName": "pw-bayern-home-2526",
+      "club": {
+        "name": "FC Bayern München",
+        "country": "Germany",
+        "league": {
+          "country": "Germany",
+          "name": "Bundesliga"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":11,
+      "imageName": "pw-dortmund-home-2526",
+      "club": {
+        "name": "Borussia Dortmund",
+        "country": "Germany",
+        "league": {
+          "country": "Germany",
+          "name": "Bundesliga"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 24,
+      "availability": true,
+      "adminsChoice": true
+    },
+    {
+      "id":12,
+      "imageName": "pw-monaco-home-2526",
+      "club": {
+        "name": "AS Monaco FC",
+        "country": "France",
+        "league": {
+          "country": "France",
+          "name": "Ligue 1"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":13,
+      "imageName": "pw-atletico-home-2526",
+      "club": {
+        "name": "Atlético Madrid",
+        "country": "Spain",
+        "league": {
+          "country": "Spain",
+          "name": "La Liga"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":14,
+      "imageName": "pw-barcelona-away-2526",
+      "club": {
+        "name": "FC Barcelona",
+        "country": "Spain",
+        "league": {
+          "country": "Spain",
+          "name": "La Liga"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":15,
+      "imageName": "pw-real-madrid-away-2526",
+      "club": {
+        "name": "Real Madrid CF",
+        "country": "Spain",
+        "league": {
+          "country": "Spain",
+          "name": "La Liga"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": false
+    },
+    {
+      "id":16,
+      "imageName": "pw-inter-away-2526",
+      "club": {
+        "name": "FC Internazionale Milano",
+        "country": "Italy",
+        "league": {
+          "country": "Italy",
+          "name": "Serie A"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["M", "L", "XL", "XXL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":17,
+      "imageName": "pw-milan-away-2526",
+      "club": {
+        "name": "AC Milan",
+        "country": "Italy",
+        "league": {
+          "country": "Italy",
+          "name": "Serie A"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":18,
+      "imageName": "pw-liverpool-away-2526",
+      "club": {
+        "name": "Liverpool FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":19,
+      "imageName": "pw-man-united-away-2526",
+      "club": {
+        "name": "Manchester United FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":20,
+      "imageName": "pw-man-city-away-2526",
+      "club": {
+        "name": "Manchester City FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":21,
+      "imageName": "pw-chelsea-away-2526",
+      "club": {
+        "name": "Chelsea FC",
+        "country": "England",
+        "league": {
+          "country": "England",
+          "name": "Premier League"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["M", "L", "XL", "XXL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":22,
+      "imageName": "pw-juventus-away-2526",
+      "club": {
+        "name": "Juventus FC",
+        "country": "Italy",
+        "league": {
+          "country": "Italy",
+          "name": "Serie A"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 22,
+      "availability": true
+    },
+    {
+      "id":23,
+      "imageName": "pw-bayern-away-2526",
+      "club": {
+        "name": "FC Bayern München",
+        "country": "Germany",
+        "league": {
+          "country": "Germany",
+          "name": "Bundesliga"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    },
+    {
+      "id":24,
+      "imageName": "pw-dortmund-away-2526",
+      "club": {
+        "name": "Borussia Dortmund",
+        "country": "Germany",
+        "league": {
+          "country": "Germany",
+          "name": "Bundesliga"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 24,
+      "availability": true
+    },
+    {
+      "id":25,
+      "imageName": "pw-monaco-away-2526",
+      "club": {
+        "name": "AS Monaco FC",
+        "country": "Monaco",
+        "league": {
+          "country": "France",
+          "name": "Ligue 1"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL"]
+      },
+      "price": 22,
+      "availability": true,
+      "adminsChoice": true
+    },
+    {
+      "id":26,
+      "imageName": "pw-atletico-away-2526",
+      "club": {
+        "name": "Atlético Madrid",
+        "country": "Spain",
+        "league": {
+          "country": "Spain",
+          "name": "La Liga"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true, 
+      
+      "adminsChoice": true
+    },
+    {
+      "id":27,
+      "imageName": "pw-psg-home-2526",
+      "club": {
+        "name": "Paris Saint-Germain",
+        "country": "France",
+        "league": {
+          "country": "France",
+          "name": "Ligue 1"
+        }
+      },
+      "product": {
+        "kitType": "home",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": false
+    },
+    {
+      "id":28,
+      "imageName": "pw-psg-away-2526",
+      "club": {
+        "name": "Paris Saint-Germain",
+        "country": "France",
+        "league": {
+          "country": "France",
+          "name": "Ligue 1"
+        }
+      },
+      "product": {
+        "kitType": "away",
+        "seasonLabel": "2025/26",
+        "sizesInStock": ["S", "M", "L", "XL", "XXL"]
+      },
+      "price": 25,
+      "availability": true
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Review selected football kits, see discounts and shipping, and complete secure checkout details on Pitchwear.">
+        <meta name="robots" content="noindex, follow">
+        <link rel="canonical" href="https://www.pitchwear.com/cart.html">
+        <title>Pitchwear - Cart & Checkout</title>
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Pitchwear">
+        <meta property="og:title" content="Pitchwear Cart & Checkout">
+        <meta property="og:description" content="Review your selected kits and proceed to checkout on Pitchwear.">
+        <meta property="og:url" content="https://www.pitchwear.com/cart.html">
+        <meta property="og:image" content="https://www.pitchwear.com/assets/img/shirt.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Pitchwear Cart & Checkout">
+        <meta name="twitter:description" content="Review your selected kits and proceed to checkout on Pitchwear.">
+        <meta name="twitter:image" content="https://www.pitchwear.com/assets/img/shirt.png">
+        <link rel="icon" type="image/png" href="assets/img/shirt.png">
+        <link rel="stylesheet" href="assets/style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://kit.fontawesome.com/1b32e1e255.js" crossorigin="anonymous"></script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "CheckoutPage",
+                "name": "Pitchwear Cart and Checkout",
+                "url": "https://www.pitchwear.com/cart.html",
+                "description": "Cart and checkout page for Pitchwear football kits."
+            }
+        </script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container top-bar">
+                <div class="row">
+                    <div id="topBarContent" class="col-12">
+                        <!-- top bar content will be rendered here -->
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                    <nav class="navbar navbar-expand-lg navbar-light">
+                        <a href="index.html" id="logo">Pitch<span id="logo-span">Wear</span></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul id="siteNavbarNav" class="navbar-nav ms-auto gap-2 gap-lg-4"></ul>
+                        </div>
+                    </nav>
+                </div>
+        </header>
+        <main>
+            <div class="container py-4">
+                <div class="row mb-4">
+                    <div class="col-12">
+                        <h1 class="mb-2 fw-bold text-main text-center">Shopping cart</h1>
+                        <p class="mb-0 text-center">Review your kits before checkout.</p>
+                    </div>
+                </div>
+
+                <div id="cartRoot" class="row g-4 align-items-stretch">
+                    <div class="col-12 col-lg-8 d-flex">
+                        <div id="cartItemsPanel" class="card kit-card border-0 shadow-sm w-100 h-100 d-flex flex-column">
+                            <div class="card-body p-5 cart-checkout-body d-flex flex-column flex-fill">
+                                <div id="cartEmptyState" class="text-center py-5 flex-fill d-flex flex-column align-items-center justify-content-center">
+                                    <i class="fas fa-shopping-basket fa-3x mb-3" aria-hidden="true"></i>
+                                    <p class="lead mb-3">Your cart is empty.</p>
+                                    <a href="index.html" class="btn btn-teal">Browse kits</a>
+                                </div>
+                                <div id="cartItemsBody" class="d-none flex-fill" aria-live="polite"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 d-flex">
+                        <div class="card kit-card border-0 shadow-sm w-100 h-100 d-flex flex-column">
+                            <div class="card-body p-5 cart-products-body d-flex flex-column flex-fill">
+                                <h2 class="h5 mb-3">Order summary</h2>
+                                <dl class="row small mb-0">
+                                    <dt class="col-6">Subtotal</dt>
+                                    <dd class="col-6 text-end" id="cartSubtotal">0.00 €</dd>
+                                    <dt class="col-6">Discount</dt>
+                                    <dd class="col-6 text-end" id="cartDiscount">—</dd>
+                                    <dt class="col-6">Estimated shipping</dt>
+                                    <dd class="col-6 text-end" id="cartShipping">—</dd>
+                                </dl>
+                                <div class="mt-auto pt-4">
+                                    <hr class="mt-0">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="fw-semibold">Total</span>
+                                        <span class="h5 mb-0" id="cartTotal">0.00 €</span>
+                                    </div>
+                                    <button type="button" class="btn btn-teal w-100" id="checkoutBtn" disabled>Checkout</button>
+                                    <p id="checkoutHint" class="small mt-3 mb-0">Checkout will be enabled when your cart has items.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="checkoutFormWrap" class="row mt-4 d-none">
+                    <div class="col-12 col-lg-10 mx-auto">
+                        <div class="card kit-card border-0 shadow-sm">
+                            <div class="card-body p-3">
+                                <h2 class="h5 mb-2">Checkout details</h2>
+                                <form id="checkoutForm" novalidate>
+                                    <div class="row g-2">
+                                        <div class="col-12 col-md-6">
+                                            <label for="checkoutName" class="form-label">Name <span class="required-mark">*</span> (2-50 chars)</label>
+                                            <input type="text" id="checkoutName" class="form-control" maxlength="50" placeholder="Enter your name" required>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <label for="checkoutSurname" class="form-label">Surname <span class="required-mark">*</span> (2-50 chars)</label>
+                                            <input type="text" id="checkoutSurname" class="form-control" maxlength="50" placeholder="Enter your surname" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="checkoutAddress" class="form-label">Address <span class="required-mark">*</span> (5-120 chars)</label>
+                                            <input type="text" id="checkoutAddress" class="form-control" maxlength="120" placeholder="Enter your address" required>
+                                        </div>
+                                        <div class="col-12 col-md-4">
+                                            <label for="checkoutCountry" class="form-label">Country <span class="required-mark">*</span> (2-60 chars)</label>
+                                            <input type="text" id="checkoutCountry" class="form-control" maxlength="60" placeholder="Enter your country" required>
+                                        </div>
+                                        <div class="col-12 col-md-4">
+                                            <label for="checkoutCity" class="form-label">City <span class="required-mark">*</span> (2-60 chars)</label>
+                                            <input type="text" id="checkoutCity" class="form-control" maxlength="60" placeholder="Enter your city" required>
+                                        </div>
+                                        <div class="col-12 col-md-4">
+                                            <label for="checkoutPostalCode" class="form-label">Postal code <span class="required-mark">*</span> (3-12 chars)</label>
+                                            <input type="text" id="checkoutPostalCode" class="form-control" maxlength="12" placeholder="Enter your postal code" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <fieldset>
+                                                <legend class="form-label mb-2">Card type <span class="required-mark">*</span></legend>
+                                                <div class="d-flex flex-wrap gap-3">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="radio" name="checkoutCardType" id="checkoutCardVisa" value="visa" required>
+                                                        <label class="form-check-label" for="checkoutCardVisa">Visa</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="radio" name="checkoutCardType" id="checkoutCardMastercard" value="mastercard" required>
+                                                        <label class="form-check-label" for="checkoutCardMastercard">Mastercard</label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="radio" name="checkoutCardType" id="checkoutCardAmex" value="amex" required>
+                                                        <label class="form-check-label" for="checkoutCardAmex">AmEx</label>
+                                                    </div>
+                                                </div>
+                                            </fieldset>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="checkoutCardNumber" class="form-label">Card number <span class="required-mark">*</span> (13-19 digits)</label>
+                                            <input type="text" id="checkoutCardNumber" class="form-control" maxlength="23" placeholder="Enter your card number" required>
+                                        </div>
+                                        <div class="col-12 col-md-4">
+                                            <label for="checkoutCardCvc" class="form-label">CVC <span class="required-mark">*</span> (3-4 digits)</label>
+                                            <input type="text" id="checkoutCardCvc" class="form-control" maxlength="4" placeholder="Enter your CVC" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <p id="checkoutEtaText" class="mb-0">
+                                                Estimated time of arrival: <strong>5 days</strong>
+                                            </p>
+                                        </div>
+                                        <div class="col-12 d-flex gap-2">
+                                            <button type="button" class="btn btn-outline-secondary w-50" id="clearCheckoutBtn">Clear all</button>
+                                            <button type="submit" class="btn btn-teal w-50">Confirm checkout</button>
+                                        </div>
+                                    </div>
+                                </form>
+                                <div id="checkoutFormErrors" class="alert alert-danger mt-3 d-none" role="alert" aria-live="polite"></div>
+                                <div id="checkoutFormSuccess" class="alert alert-success mt-3 d-none" role="status" aria-live="polite">
+                                    Checkout details submitted successfully. We will process your order shortly.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+        <footer>
+            <div class="container py-4 footer-bar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <p class="mb-1 text-center fw-bold">Where to find us:</p>
+                            <div id="socials" class="social-media-icons"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <p class="mt-1 mb-0 text-center fw-bold">Copyright &copy; 2026 Nenad Konstantinović 80/24</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="assets/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pitchwear - Football Kit Catalog</title>
+        <meta name="description" content="Browse premium football kits from top European clubs. Filter by club, league, and kit type, then add your favorites to cart on Pitchwear.">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://www.pitchwear.com/index.html">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Pitchwear">
+        <meta property="og:title" content="Pitchwear | Football Kit Catalog">
+        <meta property="og:description" content="Browse premium football kits from top European clubs with smart filters and recommendations.">
+        <meta property="og:url" content="https://www.pitchwear.com/index.html">
+        <meta property="og:image" content="https://www.pitchwear.com/assets/img/shirt.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Pitchwear | Football Kit Catalog">
+        <meta name="twitter:description" content="Browse premium football kits from top European clubs with smart filters and recommendations.">
+        <meta name="twitter:image" content="https://www.pitchwear.com/assets/img/shirt.png">
+        <link rel="icon" type="image/png" href="assets/img/shirt.png">
+        <link rel="stylesheet" href="assets/style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://kit.fontawesome.com/1b32e1e255.js" crossorigin="anonymous"></script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "name": "Pitchwear",
+                "url": "https://www.pitchwear.com/",
+                "inLanguage": "en",
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": "https://www.pitchwear.com/index.html",
+                    "query-input": "required name=search_term_string"
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container top-bar">
+                <div class="row">
+                    <div id="topBarContent" class="col-12">
+                        <i class="fas fa-arrow-left"></i>
+                        <!-- top bar conten t will be rendered here -->
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                    <nav class="navbar navbar-expand-lg navbar-light">
+                        <a href="index.html" id="logo">Pitch<span id="logo-span">Wear</span></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <!-- The navigation will be rendered here -->
+                            <ul id="siteNavbarNav" class="navbar-nav ms-auto gap-2 gap-lg-4"></ul>
+                        </div>
+                    </nav>
+                </div>
+        </header>
+        <main>
+            <div class="container py-4">
+                <div class="row mb-3">
+                    <div class="col-12">
+                        <h1 class="text-center fw-bold text-main">Welcome to Pitch<span id="logo-span">Wear</span>!</h1>
+                        <p class="mb-1 text-center">The best kit catalog for the best football clubs in Europe. <i class="fa fa-futbol-o" aria-hidden="true"></i></p>
+                    </div>
+                </div>
+                <div id="kitsCatalogToolbar" class="row g-3 mb-4 align-items-end">
+                    <div class="col-12 col-lg-4">
+                        <label for="kitSearchInput" class="form-label small mb-1">Search by club name</label>
+                        <input type="search" id="kitSearchInput" class="form-control" placeholder="e.g. FC Barcelona">
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-2">
+                        <label for="kitSortSelect" class="form-label small mb-1">Sort</label>
+                        <select id="kitSortSelect" class="form-select">
+                            <option value="default">Default</option>
+                            <option value="price-asc">Price - Ascending</option>
+                            <option value="price-desc">Price - Descending</option>
+                            <option value="club-az">Club - A-Z</option>
+                            <option value="club-za">Club - Z-A</option>
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-2">
+                        <label for="kitTypeFilter" class="form-label small mb-1">Kit type</label>
+                        <select id="kitTypeFilter" class="form-select">
+                            <option value="all">All types</option>
+                            <option value="home">Home</option>
+                            <option value="away">Away</option>
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-2">
+                        <label for="kitLeagueFilter" class="form-label small mb-1">League</label>
+                        <select id="kitLeagueFilter" class="form-select">
+                            <option value="all">All leagues</option>
+                        </select>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-2">
+                        <button type="button" id="kitClearFiltersBtn" class="btn btn-teal w-100">
+                            Clear all
+                        </button>
+                    </div>
+                    <div class="col-12 d-flex flex-wrap align-items-center justify-content-center gap-3">
+                        <div class="form-check mb-0">
+                            <input type="checkbox" class="form-check-input" id="kitInStockOnly" autocomplete="off">
+                            <label class="form-check-label small" for="kitInStockOnly">Show only kits in stock</label>
+                        </div>
+                        <p id="kitsDisplayedCount" class="small mb-0 text-secondary text-center" aria-live="polite">—</p>
+                        <button type="button" id="recommendsBtn" class="btn btn-teal btn-sm" aria-pressed="false">
+                            Show our recommendations
+                        </button>
+                    </div>
+                </div>
+                <div id="kitsCatalogRow" class="row g-4">
+                    <!-- The kits will be rendered here -->
+                </div>
+                <div id="kitsLoadMoreWrap" class="row d-none" aria-hidden="true">
+                    <div class="col-12 text-center py-2 pt-4">
+                        <button type="button" id="kitsLoadMoreBtn" class="btn btn-teal">
+                            Load more
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+        <footer>
+            <div class="container py-4 footer-bar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <p class="mb-1 text-center fw-bold">Where to find us:</p>
+                            <div id="socials" class="social-media-icons">
+                                 <!-- social media icons will be rendered here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <p class="mt-1 mb-0 text-center fw-bold">Copyright &copy; 2026 Nenad Konstantinović 80/24</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+         
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="assets/main.js"></script>
+    </body>
+</html>

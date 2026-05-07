@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pitchwear - Contact & Support</title>
+        <meta name="description" content="Contact Pitchwear for order help, product questions, returns and general support using our customer contact form.">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://www.pitchwear.com/contact.html">
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Pitchwear">
+        <meta property="og:title" content="Contact Pitchwear | Customer Support">
+        <meta property="og:description" content="Reach Pitchwear support for order, delivery, returns, and product inquiries.">
+        <meta property="og:url" content="https://www.pitchwear.com/contact.html">
+        <meta property="og:image" content="https://www.pitchwear.com/assets/img/shirt.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Contact Pitchwear | Customer Support">
+        <meta name="twitter:description" content="Reach Pitchwear support for order, delivery, returns, and product inquiries.">
+        <meta name="twitter:image" content="https://www.pitchwear.com/assets/img/shirt.png">
+        <link rel="icon" type="image/png" href="assets/img/shirt.png">
+        <link rel="stylesheet" href="assets/style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://kit.fontawesome.com/1b32e1e255.js" crossorigin="anonymous"></script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ContactPage",
+                "name": "Contact Pitchwear",
+                "url": "https://www.pitchwear.com/contact.html",
+                "description": "Customer support contact page for Pitchwear."
+            }
+        </script>
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container top-bar">
+                <div class="row">
+                    <div id="topBarContent" class="col-12">
+                        <!-- top bar conten t will be rendered here -->
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                    <nav class="navbar navbar-expand-lg navbar-light">
+                        <a href="index.html" id="logo">Pitch<span id="logo-span">Wear</span></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <!-- The navigation will be rendered here -->
+                            <ul id="siteNavbarNav" class="navbar-nav ms-auto gap-2 gap-lg-4"></ul>
+                        </div>
+                    </nav>
+                </div>
+        </header>
+        <main>
+            <div class="container py-4">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8">
+                        <div>
+                            <h1 class="text-center fw-bold text-main mb-3">Contact us</h1>
+                            <p class="text-center mb-4">Fill the form below and we will get back to you.</p>
+                        </div>
+                        <form id="contactForm" class="contact-form card border-0 shadow-sm p-4" novalidate>
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label for="contactFirstName" class="form-label">First name <span class="required-mark">*</span> (2-50 chars)</label>
+                                    <input type="text" id="contactFirstName" name="firstName" class="form-control" autocomplete="given-name" placeholder="Letters, spaces, hyphens and apostrophes allowed" required maxlength="50">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label for="contactLastName" class="form-label">Last name <span class="required-mark">*</span> (2-50 chars)</label>
+                                    <input type="text" id="contactLastName" name="lastName" class="form-control" autocomplete="family-name" placeholder="Letters, spaces, hyphens and apostrophes allowed" required maxlength="50">
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactEmail" class="form-label">Email <span class="required-mark">*</span> (max 120 chars)</label>
+                                    <input type="email" id="contactEmail" name="email" class="form-control" autocomplete="email" placeholder="e.g. name@example.com" required maxlength="120">
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactReason" class="form-label">Reason for contact <span class="required-mark">*</span></label>
+                                    <select id="contactReason" name="reason" class="form-select" required>
+                                        <option value="" selected disabled>Select a reason…</option>
+                                        <option value="general">General question</option>
+                                        <option value="order">Order / delivery</option>
+                                        <option value="returns">Returns &amp; refunds</option>
+                                        <option value="product">Product question</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactDetails" class="form-label">More details <span class="required-mark">*</span> (10-2000 chars)</label>
+                                    <textarea id="contactDetails" name="details" class="form-control" rows="5" maxlength="2000" placeholder="Any symbols/punctuation allowed; cannot be blank/spaces only."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <fieldset>
+                                        <legend class="form-label mb-2">Have you bought from us before? <span class="required-mark">*</span></legend>
+                                        <div class="d-flex flex-wrap gap-3">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="purchasedBefore" id="contactPurchasedYes" value="yes" required>
+                                                <label class="form-check-label" for="contactPurchasedYes">Yes</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="purchasedBefore" id="contactPurchasedNo" value="no" required>
+                                                <label class="form-check-label" for="contactPurchasedNo">No</label>
+                                            </div>
+                                        </div>
+                                    </fieldset>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="contactNewsletter" name="newsletter" value="1">
+                                        <label class="form-check-label" for="contactNewsletter">Subscribe me to the newsletter</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-teal w-100">Submit</button>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="contactFormErrors" class="alert alert-danger mt-3 d-none" role="alert" aria-live="polite"></div>
+                        <div id="contactFormSuccess" class="alert alert-success mt-3 d-none" role="status" aria-live="polite">Thank you for contacting us, we will get back to you as soon as possible. If you have any other questions, please feel free to contact us again.</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <button type="button" id="backToTopBtn" class="back-to-top-btn" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+        <footer>
+            <div class="container py-4 footer-bar">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <p class="mb-1 text-center fw-bold">Where to find us:</p>
+                            <div id="socials" class="social-media-icons"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12">
+                            <p class="mt-1 mb-0 text-center fw-bold">Copyright &copy; 2026 Nenad Konstantinović 80/24</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="assets/main.js"></script>
+    </body>
+</html>
